@@ -18,13 +18,7 @@
         pkgs = nixpkgs.legacyPackages.${system};
         version =
           let
-            rev =
-              if self ? shortRev then
-                self.shortRev
-              else if self ? dirtyShortRev then
-                self.dirtyShortRev
-              else
-                "unknown-dirty";
+            rev = self.shortRev or (self.dirtyShortRev or "unknown-dirty");
           in
           "${pkgs.lib.substring 0 8 self.lastModifiedDate}-${rev}";
         nbx = pkgs.callPackage ./nix/package.nix { inherit version; };
