@@ -1,5 +1,7 @@
 # nbx
 
+[![circus](https://build.brkn.lol/badge/nbx.svg)](https://build.brkn.lol/badge/nbx)
+
 This script provides a command-line interface for interacting with a NetBox
 instance. It supports a range of operations to list, filter, and manipulate
 NetBox data through both [REST](https://demo.netbox.dev/static/docs/rest-api/overview/)
